@@ -22,7 +22,7 @@
     "etch": "0.14.1",
     "fs-plus": "^3.1.1",
     "fuzzaldrin": "^2.1",
-    "glob": "15.0.8",
+    "glob": "15.0.9",
     "hosted-git-info": "^10.1.1",
     "marked": "^18.4.2",
     "request": "^2.88.2",
