@@ -24,7 +24,7 @@
     "fuzzaldrin": "^2.1",
     "glob": "15.0.9",
     "hosted-git-info": "^10.1.1",
-    "marked": "^18.4.2",
+    "marked": "^18.4.4",
     "request": "^2.88.2",
     "season": "^6.0.2",
     "semver": "^7.8.6",
